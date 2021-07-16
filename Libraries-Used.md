@@ -8,3 +8,5 @@
 * [GSYVideoPlayer](https://github.com/CarGuo/GSYVideoPlayer) 用于视频播放
 * [Radiography](https://github.com/square/radiography) 开发辅助工具，用于以文本的方式输出当前的 view tree
 * [LeakCanary](https://github.com/square/leakcanary) 用于检测内存泄漏
+
+### 关于依赖的更新，可以查看项目目录下的 [checkDepVersions.gradle],里面有详细的说明
